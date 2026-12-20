@@ -30,10 +30,13 @@ build\CorpseStudioTests_artefacts\Release\CorpseStudioTests.exe ui <folder> 1
 build\DSBMTests_artefacts\Release\DSBMTests.exe --dump-gui <folder>\dsbm
 ```
 
-GraveShift nie ma takiego trybu, więc strona pokazuje „Brak zrzutu z FL Studio w folderze”.
-Żeby dodać własny zrzut: zapisz go jako `assets/shots/graveshift-1.webp` (oraz mniejszy
-`graveshift-1-sm.webp`, ok. 720 px szerokości) i w `js/data.js` wpisz
-`shots: [['graveshift-1', 'Opis zdjęcia']]`.
+GraveShift nie ma takiego trybu, więc jego zdjęcie to zrzut okna działającej wersji Standalone
+(`build\GraveShift_artefacts\Release\Standalone\GraveShift.exe`), przycięty do samego interfejsu.
+Na stronie ma podpis „Zrzut okna wtyczki” (w `js/data.js` trzeci element `'app'`).
+
+Żeby dodać lub podmienić zdjęcie: zapisz je jako `assets/shots/<nazwa>.webp` (oraz mniejsze
+`<nazwa>-sm.webp`, ok. 720 px szerokości) i dopisz w `js/data.js` do listy `shots`
+wpis `['<nazwa>', 'Opis zdjęcia']`.
 
 ## Struktura
 

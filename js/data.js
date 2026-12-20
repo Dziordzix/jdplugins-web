@@ -1,7 +1,8 @@
 /* JD Plugins – dane wtyczek. Tu zmieniasz teksty i zdjęcia.
    Zdjęcia (assets/shots/*.webp) to prawdziwe okna wtyczek zapisane do PNG przez ich własne
    programy testowe (ten sam kod edytora, który widać w FL Studio). Pusta lista `shots`
-   oznacza, że w folderze wtyczki nie ma żadnego zrzutu – strona pokaże wtedy komunikat. */
+   oznacza, że w folderze wtyczki nie ma żadnego zrzutu – strona pokaże wtedy komunikat.
+   Trzeci element 'app' = zrzut działającego programu wtyczki (wersja Standalone). */
 
 window.JD_PLUGINS = [
   {
@@ -120,7 +121,9 @@ window.JD_PLUGINS = [
       ['2', 'Gałki', 'Pitch i Mix'],
       ['23 ms', 'Opóźnienia', 'FL Studio kompensuje je samo']
     ],
-    shots: []
+    shots: [
+      ['graveshift-1', 'Okno wtyczki · Pitch 0 st, Mix 100%', 'app']
+    ]
   }
 ];
 

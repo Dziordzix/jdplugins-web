@@ -8,7 +8,10 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shotSrc = (id, small) => `assets/shots/${id}${small ? '-sm' : ''}.webp`;
   const NO_SHOT = 'Brak zrzutu z FL Studio w folderze';
-  const RENDER_TIP = 'Prawdziwe okno wtyczki zapisane przez jej program testowy';
+  const SOURCES = {
+    render: ['Render GUI z kodu wtyczki', 'Prawdziwe okno wtyczki zapisane przez jej program testowy'],
+    app: ['Zrzut okna wtyczki', 'Zrzut działającej wtyczki (wersja Standalone)']
+  };
 
   function plural(n, one, few, many) {
     if (n === 1) return one;
@@ -85,9 +88,13 @@
       $('#v-thumbs').innerHTML = '';
       return;
     }
-    const [id, cap] = p.shots[i];
+    const [id, cap, kind] = p.shots[i];
+    const [srcLabel, srcTip] = SOURCES[kind] || SOURCES.render;
     box.innerHTML = `<img src="${shotSrc(id)}" alt="${esc(p.name)} – ${esc(cap)}" decoding="async">
-      <p class="caption"><span>${esc(cap)}</span><span class="badge" data-tip="${RENDER_TIP}" tabindex="0">Render GUI z kodu wtyczki</span></p>`;
+      <p class="caption"><span>${esc(cap)}</span><span class="badge" data-tip="${srcTip}" tabindex="0">${srcLabel}</span></p>`;
+    const img = box.querySelector('img');
+    const cap1 = () => { img.style.width = `min(100%, ${Math.round(img.naturalWidth * 1.5)}px)`; };   // małe zrzuty bez rozmycia
+    if (img.complete && img.naturalWidth) cap1(); else img.addEventListener('load', cap1, { once: true });
     $('#v-thumbs').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-current', k === i ? 'true' : 'false'));
   }
 

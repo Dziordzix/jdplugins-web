@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -33,7 +33,10 @@
   <main id="top">
     <section class="hero">
       <p class="eyebrow">Autorskie wtyczki VST3</p>
-      <h1>JD Plugins</h1>
+      <h1 class="wordmark" aria-label="JD Plugins">
+        <span class="wm-badge" aria-hidden="true">JD</span>
+        <span class="wm-word" aria-hidden="true">Plugins</span>
+      </h1>
       <p class="lead">Wirtualny sprzęt do gitary i basu. Windows, testowane w FL Studio.</p>
       <ul class="hero-stats">
         <li><b id="stat-plugins">5</b> <span id="stat-plugins-l">Wtyczek</span></li>
@@ -73,7 +76,7 @@
   <footer class="footer">
     <p class="foot-brand">JD Plugins</p>
     <p>VST3 · Windows · Testowane w FL Studio</p>
-    <p class="fine">Zdjęcia to prawdziwe okna wtyczek zapisane przez ich programy testowe. Nazwy zespołów opisują tylko inspirację. Projekt prywatny, niezwiązany z wykonawcami ani producentami sprzętu. © <span id="year">2026</span> JD</p>
+    <p class="fine">Zdjęcia to prawdziwe okna wtyczek: zapisane przez ich programy testowe lub zrzucone z działającego programu (GraveShift). Nazwy zespołów opisują tylko inspirację. Projekt prywatny, niezwiązany z wykonawcami ani producentami sprzętu. © <span id="year">2026</span> JD</p>
   </footer>
 
   <dialog class="view" id="view" aria-labelledby="v-title">
