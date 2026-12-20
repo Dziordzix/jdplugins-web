@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JD Plugins · Autorskie Wtyczki VST3</title>
-  <meta name="description" content="JD Plugins – autorskie wtyczki VST3 do gitary i basu. Pokręć gałkami, przełączaj presety i zobacz, jak działają.">
-  <meta name="theme-color" content="#eef1f6">
+  <meta name="description" content="JD Plugins – autorskie wtyczki VST3 do gitary i basu. Prawdziwe okna wtyczek, inspiracje i krótkie opisy.">
+  <meta name="theme-color" content="#f4f5f7">
   <meta property="og:type" content="website">
   <meta property="og:title" content="JD Plugins · Autorskie Wtyczki VST3">
-  <meta property="og:description" content="5 wtyczek do gitary i basu. Wejdź, pokręć gałkami i posłuchaj oczami.">
+  <meta property="og:description" content="5 autorskich wtyczek VST3 do gitary i basu.">
   <meta property="og:url" content="https://dziordzix.github.io/jdplugins-web/">
   <meta property="og:image" content="https://dziordzix.github.io/jdplugins-web/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -18,153 +18,90 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=UnifrakturMaguntia&family=Metal+Mania&family=Nosifer&family=Pirata+One&family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <defs>
-      <linearGradient id="jd-pearl" x1="0" y1="1" x2="1" y2="0">
-        <stop offset="0" stop-color="#9fd8ff"/><stop offset=".45" stop-color="#9a8cff"/><stop offset=".75" stop-color="#e59ad8"/><stop offset="1" stop-color="#ffd1a8"/>
-      </linearGradient>
-      <linearGradient id="jd-violet" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0" stop-color="#7d3cff"/><stop offset="1" stop-color="#e07bd8"/>
-      </linearGradient>
-      <linearGradient id="jd-dsbm-arc" x1="0" y1="1" x2="1" y2="0">
-        <stop offset="0" stop-color="#24432f"/><stop offset="1" stop-color="#b8404d"/>
-      </linearGradient>
-    </defs>
-  </svg>
-  <canvas id="glitter" aria-hidden="true"></canvas>
-  <div class="pearl" aria-hidden="true"></div>
-
   <header class="nav">
-    <a class="brand" href="#top" aria-label="JD Plugins – na górę">
-      <img src="assets/favicon.svg" alt="" width="34" height="34">
-      <span>JD Plugins</span>
-    </a>
+    <a class="brand" href="#top"><img src="assets/favicon.svg" alt="" width="30" height="30"> JD Plugins</a>
     <nav>
       <a href="#wtyczki">Wtyczki</a>
-      <a href="#jak">Jak To Działa</a>
+      <a href="#slowniczek">Słowniczek</a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- HERO -->
     <section class="hero">
-      <div class="hero-text">
-        <p class="eyebrow"><span class="dot"></span> Autorskie wtyczki VST3</p>
-        <h1 class="chrome-title">JD<br>Plugins</h1>
-        <p class="lead">Wirtualny sprzęt do gitary i basu. <strong>Wejdź, pokręć gałkami, zobacz, jak to działa.</strong></p>
-        <div class="hero-cta">
-          <a class="btn btn-chrome" href="#wtyczki">Zobacz Wtyczki <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-ghost" href="#jak">Co To Jest VST3?</a>
-        </div>
-        <ul class="hero-stats">
-          <li><b id="stat-plugins">5</b><span id="stat-plugins-l">Wtyczek</span></li>
-          <li><b id="stat-presets">0</b><span id="stat-presets-l">Presetów</span></li>
-          <li><b id="stat-knobs">0</b><span id="stat-knobs-l">Gałek</span></li>
-        </ul>
-      </div>
-      <div class="hero-toy">
-        <div class="toy-ring">
-          <div id="hero-knob"></div>
-        </div>
-        <p class="toy-hint">Złap i pokręć <span aria-hidden="true">↻</span></p>
-      </div>
+      <p class="eyebrow">Autorskie wtyczki VST3</p>
+      <h1>JD Plugins</h1>
+      <p class="lead">Wirtualny sprzęt do gitary i basu. Windows, testowane w FL Studio.</p>
+      <ul class="hero-stats">
+        <li><b id="stat-plugins">5</b> <span id="stat-plugins-l">Wtyczek</span></li>
+        <li><b id="stat-shots">0</b> <span id="stat-shots-l">Zdjęć GUI</span></li>
+        <li><b>VST3</b> <span>Windows</span></li>
+      </ul>
     </section>
 
-    <!-- WTYCZKI -->
     <section class="section" id="wtyczki">
-      <div class="section-head reveal">
+      <div class="section-head">
         <h2>Wtyczki</h2>
         <div class="filters" id="filters" role="group" aria-label="Filtruj wtyczki"></div>
       </div>
       <div class="grid" id="grid"></div>
     </section>
 
-    <!-- JAK TO DZIAŁA -->
-    <section class="section" id="jak">
-      <div class="section-head reveal">
-        <h2>Jak To Działa?</h2>
-        <p class="sub">VST3 = wirtualny sprzęt w programie do muzyki.</p>
+    <section class="section" id="slowniczek">
+      <div class="section-head">
+        <h2>Słowniczek</h2>
+        <p class="sub">Najedź na słowo.</p>
       </div>
-      <ol class="steps reveal">
-        <li class="step">
-          <span class="step-n">1</span>
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6l6 6-3 3 2 2-10 10a8 8 0 1 1-6-6l10-10 2 2z"/><circle cx="17" cy="31" r="2.5"/></svg>
-          <h3>Podłącz Gitarę</h3>
-          <p>Do komputera, przez interfejs audio.</p>
-        </li>
-        <li class="step">
-          <span class="step-n">2</span>
-          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="24" rx="3"/><path d="M2 39h44M14 21h4M22 17v8M30 19v4"/></svg>
-          <h3>Wstaw Wtyczkę</h3>
-          <p>W FL Studio, na ścieżkę z gitarą.</p>
-        </li>
-        <li class="step">
-          <span class="step-n">3</span>
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h6l4-10 6 22 6-28 6 24 4-8h8"/></svg>
-          <h3>Graj</h3>
-          <p>Wtyczka udaje wzmacniacz, kolumnę i efekty.</p>
-        </li>
-      </ol>
-      <div class="glossary reveal">
-        <span class="gl" data-tip="Ile przesteru – od czystego do ściany">Gain</span>
-        <span class="gl" data-tip="Gotowe ustawienie wszystkich gałek">Preset</span>
-        <span class="gl" data-tip="Ustawienie do grania riffów">Rhythm</span>
-        <span class="gl" data-tip="Ustawienie do solówek">Lead</span>
-        <span class="gl" data-tip="Wirtualna kolumna głośnikowa">Cab / IR</span>
-        <span class="gl" data-tip="Wycisza szum, gdy nie grasz">Noise Gate</span>
-        <span class="gl" data-tip="Pogłos – brzmienie dużej sali">Reverb</span>
-        <span class="gl" data-tip="Echo – powtórzenia dźwięku">Delay</span>
-        <span class="gl" data-tip="Jeden półton = jeden próg na gryfie">Półton</span>
+      <div class="glossary">
+        <span class="gl" tabindex="0" data-tip="Wirtualny sprzęt w programie do muzyki">VST3</span>
+        <span class="gl" tabindex="0" data-tip="Ile przesteru – od czystego do ściany">Gain</span>
+        <span class="gl" tabindex="0" data-tip="Gotowe ustawienie wszystkich gałek">Preset</span>
+        <span class="gl" tabindex="0" data-tip="Ustawienie do grania riffów">Rhythm</span>
+        <span class="gl" tabindex="0" data-tip="Ustawienie do solówek">Lead</span>
+        <span class="gl" tabindex="0" data-tip="Wirtualna kolumna głośnikowa">Cab / IR</span>
+        <span class="gl" tabindex="0" data-tip="Wycisza szum, gdy nie grasz">Noise Gate</span>
+        <span class="gl" tabindex="0" data-tip="Pogłos – brzmienie dużej sali">Reverb</span>
+        <span class="gl" tabindex="0" data-tip="Echo – powtórzenia dźwięku">Delay</span>
+        <span class="gl" tabindex="0" data-tip="Jeden próg na gryfie">Półton</span>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="foot-brand"><img src="assets/favicon.svg" alt="" width="28" height="28"> JD Plugins</div>
+    <p class="foot-brand">JD Plugins</p>
     <p>VST3 · Windows · Testowane w FL Studio</p>
-    <p class="fine">Nazwy zespołów opisują tylko inspirację. Projekt prywatny, niezwiązany z wykonawcami ani producentami sprzętu. © <span id="year">2026</span> JD</p>
+    <p class="fine">Zdjęcia to prawdziwe okna wtyczek zapisane przez ich programy testowe. Nazwy zespołów opisują tylko inspirację. Projekt prywatny, niezwiązany z wykonawcami ani producentami sprzętu. © <span id="year">2026</span> JD</p>
   </footer>
 
-  <!-- MODAL -->
-  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="m-title">
-    <div class="modal-backdrop" id="modal-backdrop"></div>
-    <div class="modal-panel">
-      <header class="modal-head">
+  <dialog class="view" id="view" aria-labelledby="v-title">
+    <div class="view-inner">
+      <header class="view-head">
         <div>
-          <span class="chip chip-genre" id="m-genre"></span>
-          <h2 id="m-title"></h2>
+          <span class="chip" id="v-genre"></span>
+          <h2 id="v-title"></h2>
         </div>
-        <div class="modal-actions">
-          <button class="icon-btn share" id="m-share" type="button" aria-label="Udostępnij link"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg><span>Udostępnij</span></button>
-          <button class="icon-btn" id="m-prev" type="button" aria-label="Poprzednia wtyczka"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <button class="icon-btn" id="m-next" type="button" aria-label="Następna wtyczka"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-          <button class="icon-btn close" id="m-close" type="button" aria-label="Zamknij"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div class="view-actions">
+          <button type="button" class="btn" id="v-copy">Kopiuj link</button>
+          <button type="button" class="btn icon" id="v-prev" aria-label="Poprzednia wtyczka">‹</button>
+          <button type="button" class="btn icon" id="v-next" aria-label="Następna wtyczka">›</button>
+          <button type="button" class="btn icon dark" id="v-close" aria-label="Zamknij" autofocus>×</button>
         </div>
       </header>
-      <div class="modal-stage-wrap">
-        <div class="modal-stage" id="modal-stage"></div>
-        <p class="swipe-hint">← Przesuń w bok, żeby zobaczyć całość →</p>
+      <div class="view-media" id="v-media"></div>
+      <div class="thumbs" id="v-thumbs"></div>
+      <div class="view-info">
+        <div class="info"><span class="label">Inspiracja</span><p id="v-insp"></p></div>
+        <div class="info"><span class="label">Dla kogo</span><p id="v-who"></p></div>
+        <div class="info"><span class="label">Na czym polega</span><ul class="points" id="v-points"></ul></div>
       </div>
-      <div id="m-extra"></div>
-      <div class="modal-info">
-        <div class="info-card"><span class="info-l">Inspiracja</span><p id="m-insp"></p></div>
-        <div class="info-card"><span class="info-l">Dla kogo</span><p id="m-who"></p></div>
-        <div class="info-card"><span class="info-l">Na czym polega</span><ul id="m-points"></ul></div>
-      </div>
-      <div class="stats-row" id="m-stats"></div>
+      <div class="stats" id="v-stats"></div>
     </div>
-  </div>
+  </dialog>
 
   <script src="js/data.js"></script>
-  <script src="js/mockup.js"></script>
   <script src="js/main.js"></script>
-  <script>
-    /* podpowiedzi w słowniczku */
-    document.querySelectorAll('.gl').forEach(function (el) { el.tabIndex = 0; JDMockup.bindTip(el, el.getAttribute('data-tip')); });
-  </script>
 </body>
 </html>

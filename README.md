@@ -13,17 +13,36 @@ Czysty HTML/CSS/JS, bez budowania i bez zależności – działa od razu na GitH
 | DSBM Guitar Rig | Depresyjny black metal | `Claude_wtyczka` |
 | GraveShift | Niskie stroje, pitch shifter | `wtyczka_pitch` |
 
-Podglądy GUI to interaktywne mockupy w HTML/CSS/SVG. Zakresy gałek, presety i palety kolorów
-są przepisane z kodu wtyczek (`Parameters.cpp`, `FactoryBanks.cpp`, `AlbumData.cpp`, `FactoryPresets.h`).
+## Zdjęcia GUI
+
+W folderach wtyczek nie ma gotowych zrzutów z FL Studio ani innych grafik. Zdjęcia w `assets/shots/`
+to prawdziwe okna wtyczek zapisane do PNG przez ich własne programy testowe (ten sam kod edytora,
+który rysuje okno w FL Studio), potem przekonwertowane do WebP:
+
+```powershell
+# TON (zapisuje ui_0..6.png do podanego folderu)
+TON_Studio_Suite_Public\build\TONPublicOfflineTest_artefacts\Release\TONPublicOfflineTest.exe <folder> --ui
+# Death (album_1..7.png)
+build\DSSTests_artefacts\Release\DSSTests.exe --only none --snapshots <folder>
+# Corpse (ui_01..16.png)
+build\CorpseStudioTests_artefacts\Release\CorpseStudioTests.exe ui <folder> 1
+# DSBM (<prefix>_main.png + _edit1..3.png)
+build\DSBMTests_artefacts\Release\DSBMTests.exe --dump-gui <folder>\dsbm
+```
+
+GraveShift nie ma takiego trybu, więc strona pokazuje „Brak zrzutu z FL Studio w folderze”.
+Żeby dodać własny zrzut: zapisz go jako `assets/shots/graveshift-1.webp` (oraz mniejszy
+`graveshift-1-sm.webp`, ok. 720 px szerokości) i w `js/data.js` wpisz
+`shots: [['graveshift-1', 'Opis zdjęcia']]`.
 
 ## Struktura
 
 ```
 index.html            strona
-css/style.css         wygląd (jasny metal, perła, brokat) + mockupy wtyczek
-js/data.js            DANE: nazwy, opisy, gałki, presety – tu zmieniasz teksty
-js/mockup.js          silnik mockupów (gałki, przełączniki, presety, scope)
-js/main.js            karty, filtry, okno szczegółów, efekty
+css/style.css         wygląd (jasny, statyczne kolory, bez animacji)
+js/data.js            DANE: nazwy, opisy, lista zdjęć – tu zmieniasz teksty
+js/main.js            filtry, karty, okno podglądu
+assets/shots/         zdjęcia GUI (pełne + *-sm.webp do kart)
 assets/               favicon, ikona, obrazek podglądu linku (og-image.png)
 .nojekyll             GitHub Pages serwuje pliki 1:1 (bez Jekylla)
 ```
@@ -63,7 +82,7 @@ gh api -X POST repos/{owner}/jdplugins-web/pages -f "source[branch]=main" -f "so
 ```
 
 Link do konkretnej wtyczki: dopisz `#ton`, `#death`, `#corpse`, `#dsbm` albo `#graveshift`
-(np. `.../jdplugins-web/#graveshift`). Przycisk **Udostępnij** w oknie wtyczki kopiuje taki link.
+(np. `.../jdplugins-web/#graveshift`). Przycisk **Kopiuj link** w oknie podglądu kopiuje taki link.
 
 ## Uwaga
 
