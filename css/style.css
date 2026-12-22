@@ -82,6 +82,12 @@ p + p, h2 + p { margin-top: var(--s2); }
 .frame { padding: 2px; border: clamp(6px, 1vw, 12px) solid transparent; border-radius: clamp(9px, 1.3vw, 16px);
   background: linear-gradient(#141924, #141924) padding-box, linear-gradient(135deg, #fff, #c3c9d2 35%, #f4f5f8 55%, #9aa2ae 80%, #e6e9ee) border-box;
   pointer-events: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; box-shadow: 0 0 0 1px color-mix(in srgb, var(--tone) 45%, transparent), 0 16px 28px -16px color-mix(in srgb, var(--tone) 70%, transparent); }
+/* cena i zakup przez Instagram */
+.entry .buy { margin-top: var(--s3); }
+.buy { display: flex; align-items: center; gap: var(--s3); }
+.buy b { font-size: 1.5rem; line-height: 1; font-stretch: 112%; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.buy a { padding: .65rem 1.9rem; border-radius: 6px; background: var(--tone); color: #fff; font-weight: 650; line-height: 1.4; text-decoration: none; }
+.buy a:hover { background: var(--ink); }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: var(--s3); font-size: .875rem; line-height: 1.4; }
 .tags li { padding: .2rem .6rem; border: 1px solid var(--line); border-radius: 3px; }
 .tags li:first-child { border-color: var(--mat); background: var(--mat); color: var(--tone); font-weight: 600; }
@@ -92,6 +98,8 @@ dt { font-weight: 700; }
 .head { display: grid; gap: var(--s3) var(--s4); padding-block: clamp(1.5rem, 4vw, 3.5rem) var(--s4); }
 .head h1 { font-size: clamp(2.3rem, 1.2rem + 5vw, 5rem); line-height: 1; }
 .head .tags { margin-top: var(--s2); }
+.head .buy { margin-top: var(--s3); }
+.head .how { margin-top: .75rem; font-size: 1rem; color: var(--soft); max-width: 46ch; }
 .block { margin-top: var(--s5); }
 .block.first { margin-top: 0; }
 .block:not(.cols) > h2 + * { margin-top: var(--s3); }
@@ -151,7 +159,7 @@ thead th { border-top: 0; color: var(--soft); font-weight: 500; font-size: .9375
   .entry:not(.wide) .mat { height: 25rem; }
   .entry:not(.wide) .mat a { display: grid; place-items: center; }
   .entry:not(.wide) .mat img { max-height: 21.5rem; width: auto; }
-  .head { grid-template-columns: 7fr 5fr; align-items: end; }
+  .head { grid-template-columns: 7fr 5fr; align-items: start; }
   .side { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); gap: var(--s3); align-items: start; }
   .scale { grid-template-columns: repeat(12, 1fr); }
   .two { grid-template-columns: 1fr 1fr; }
@@ -163,3 +171,5 @@ thead th { border-top: 0; color: var(--soft); font-weight: 500; font-size: .9375
   .brand { gap: .45rem; font-stretch: 110%; }
   .brand img { width: 30px; height: 30px; }
 }
+#jak-kupic .cols { gap: var(--s2) var(--s4); }
+#jak-kupic p { margin-top: 0; }
