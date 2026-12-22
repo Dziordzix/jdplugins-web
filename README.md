@@ -1,6 +1,6 @@
 # JD Plugins
 
-Portfolio autorskich wtyczek VST3 do gitary i basu: **https://dziordzix.github.io/jdplugins-web/**
+Portfolio autorskich wtyczek VST3 do gitary i basu: **https://jdplugins.pl/**
 
 Czysty HTML, CSS i odrobina JavaScriptu. Bez budowania i bez zewnętrznych zależności.
 
@@ -17,13 +17,14 @@ Czysty HTML, CSS i odrobina JavaScriptu. Bez budowania i bez zewnętrznych zale�
 ```
 index.html        strona główna: do czego służą wtyczki i karty wtyczek
 *.html            podstrony wtyczek, teksty zmieniasz bezpośrednio w nich
-404.html          strona błędu (ma <base href="/jdplugins-web/">, zmień po zmianie nazwy repo)
+404.html          strona błędu (ma <base href="/">, bo strona stoi w katalogu głównym domeny)
 css/style.css     wygląd; kolory wtyczek są na górze pliku (.ton, .death, ...)
 js/main.js        podmiana zrzutów i komunikat, gdy obraz się nie wczyta
 assets/shots/     zrzuty: <nazwa>.webp (pełny), <nazwa>-1200.webp i <nazwa>-800.webp
 assets/fonts/     Archivo (licencja OFL), okrojone do znaków używanych na stronie
 tools/check.py    test linków, plików i obrazków
 .nojekyll         GitHub Pages podaje pliki 1:1
+CNAME             własna domena (jdplugins.pl), nie usuwać
 ```
 
 Font zawiera litery polskie i podstawową łacinę. Inne znaki (np. `é`) pokażą się fontem systemowym.
