@@ -56,6 +56,7 @@ for name, page in pages.items():
             errors.append(f"{name}: ścieżka od korzenia domeny nie zadziała na Pages: {ref}")
             continue
         target, _, anchor = ref.partition("#")
+        target = target.partition("?")[0]
         target = target or name
         used.add(target)
         if target not in FILES:

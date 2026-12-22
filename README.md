@@ -15,7 +15,7 @@ Czysty HTML, CSS i odrobina JavaScriptu. Bez budowania i bez zewnętrznych zale�
 ## Struktura
 
 ```
-index.html        strona główna: karty wtyczek i słowniczek
+index.html        strona główna: do czego służą wtyczki i karty wtyczek
 *.html            podstrony wtyczek, teksty zmieniasz bezpośrednio w nich
 404.html          strona błędu (ma <base href="/jdplugins-web/">, zmień po zmianie nazwy repo)
 css/style.css     wygląd; kolory wtyczek są na górze pliku (.ton, .death, ...)
@@ -27,6 +27,8 @@ tools/check.py    test linków, plików i obrazków
 ```
 
 Font zawiera litery polskie i podstawową łacinę. Inne znaki (np. `é`) pokażą się fontem systemowym.
+
+Po zmianie `css/style.css` lub `js/main.js` podbij `?v=3` w plikach HTML, żeby przeglądarki pobrały nową wersję.
 
 ## Zrzuty
 
