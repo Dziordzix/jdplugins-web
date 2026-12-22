@@ -28,7 +28,7 @@ tools/check.py    test linków, plików i obrazków
 
 Font zawiera litery polskie i podstawową łacinę. Inne znaki (np. `é`) pokażą się fontem systemowym.
 
-Po zmianie `css/style.css` lub `js/main.js` podbij `?v=4` w plikach HTML, żeby przeglądarki pobrały nową wersję.
+Po zmianie `css/style.css` lub `js/main.js` podbij `?v=5` w plikach HTML, żeby przeglądarki pobrały nową wersję.
 
 ## Zrzuty
 

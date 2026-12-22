@@ -170,5 +170,5 @@ thead th { border-top: 0; color: var(--soft); font-weight: 500; font-size: .9375
   .brand { gap: .45rem; font-stretch: 110%; }
   .brand img { width: 30px; height: 30px; }
 }
-#jak-kupic .cols { gap: var(--s2) var(--s4); }
-#jak-kupic p { margin-top: 0; }
+#jak-pobrac .cols { gap: var(--s2) var(--s4); }
+#jak-pobrac p { margin-top: 0; }
