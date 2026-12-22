@@ -59,4 +59,4 @@ git push
 
 Pages publikuje gałąź `main`, zwykle po około minucie.
 
-Nazwy zespołów opisują tylko inspirację. Projekt prywatny, niezwiązany z wykonawcami ani producentami sprzętu.
+JD Plugins nie jest związane z producentami sprzętu.
