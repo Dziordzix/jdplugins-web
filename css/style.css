@@ -21,7 +21,7 @@
   --tone: #1c1b20;
   --s1: .5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem; --s5: 4rem; --s6: 6.5rem;
 }
-.ton    { --mat: #f1dfe1; --tone: #92202f; }
+.ton    { --mat: #dfebd8; --tone: #35682c; }
 .death  { --mat: #dee5f3; --tone: #2c4c92; }
 .corpse { --mat: #eee0d8; --tone: #85391d; }
 .dsbm   { --mat: #e2e5e4; --tone: #3b4a46; }
