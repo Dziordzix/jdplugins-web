@@ -20,7 +20,7 @@ index.html        strona główna: karty wtyczek i słowniczek
 404.html          strona błędu (ma <base href="/jdplugins-web/">, zmień po zmianie nazwy repo)
 css/style.css     wygląd; kolory wtyczek są na górze pliku (.ton, .death, ...)
 js/main.js        podmiana zrzutów i komunikat, gdy obraz się nie wczyta
-assets/shots/     zrzuty: <nazwa>.webp i <nazwa>-sm.webp (800 px)
+assets/shots/     zrzuty: <nazwa>.webp (pełny), <nazwa>-1200.webp i <nazwa>-800.webp
 assets/fonts/     Archivo (licencja OFL), okrojone do znaków używanych na stronie
 tools/check.py    test linków, plików i obrazków
 .nojekyll         GitHub Pages podaje pliki 1:1
@@ -40,9 +40,10 @@ CorpseStudioTests.exe ui <folder> 2
 DSBMTests.exe --dump-gui <folder>\dsbm
 ```
 
-GraveShift nie ma takiego trybu, więc jego obraz to okno wersji Standalone.
+Obrazy na stronie są wyrenderowane tą samą metodą w skali 2x (GraveShift 3x), z kopii tych programów
+ze zmienionym trzecim argumentem `createComponentSnapshot`. GraveShift nie ma własnego programu do zrzutów.
 
-Nowa pozycja w galerii to jeden `<li>` z linkiem w liście `.pick`, na wzór pozostałych.
+Nowa pozycja w galerii to jeden `<li>` z przyciskiem `data-shot="<nazwa>"` w liście `.pick`, na wzór pozostałych.
 
 ## Podgląd i publikacja
 

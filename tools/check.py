@@ -27,6 +27,8 @@ class Page(HTMLParser):
             self.ids.append(a["id"])
         self.refs += [a[k] for k in ("href", "src") if k in a and tag != "base"]
         self.refs += [s.split()[0] for s in a.get("srcset", "").split(",") if s.strip()]
+        if "data-shot" in a:
+            self.refs += [f"assets/shots/{a['data-shot']}{s}.webp" for s in ("-800", "-1200", "")]
         if tag == "img" and not {"alt", "width", "height"} <= a.keys():
             errors.append(f"{self.name}: obrazek bez alt/width/height: {a.get('src')}")
 
@@ -66,7 +68,7 @@ for ref in re.findall(r"url\('\.\./([^']+)'\)", (ROOT / "css/style.css").read_te
         errors.append(f"style.css: brak pliku {ref}")
 
 for shot in sorted(f for f in FILES if f.startswith("assets/shots/")):
-    if shot not in used and shot.replace("-sm.webp", ".webp") not in used:
+    if shot not in used:
         errors.append(f"nieużywany zrzut: {shot}")
 
 print("\n".join(errors) or f"OK: {len(pages)} stron, {len(used)} plików z linków, brak błędów")

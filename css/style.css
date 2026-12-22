@@ -15,7 +15,7 @@
 :root {
   --page: #fff;
   --ink: #1c1b20;
-  --soft: #54535c;
+  --soft: #45444d;
   --line: #d9d9df;
   --mat: #ececf0;
   --tone: #1c1b20;
@@ -29,7 +29,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
-body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.0625rem/1.6 'Archivo', system-ui, 'Segoe UI', sans-serif; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 430 1.125rem/1.6 'Archivo', system-ui, 'Segoe UI', sans-serif; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
@@ -49,16 +49,17 @@ p + p, h2 + p { margin-top: var(--s2); }
 .skip:focus { top: 1rem; }
 
 /* góra i dół strony */
-.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem var(--s3); padding-block: var(--s3); }
-.brand { font-stretch: 118%; font-weight: 700; text-decoration: none; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem var(--s3); padding-block: var(--s3); }
+.brand { display: inline-flex; align-items: center; gap: .6rem; font-stretch: 118%; font-weight: 700; text-decoration: none; }
 .top ul { display: flex; gap: var(--s3); }
 .top nav a { display: inline-block; padding-block: .3rem; }
 .foot { margin-top: var(--s6); padding-block: var(--s4) var(--s5); border-top: 1px solid var(--line); color: var(--soft); font-size: .9375rem; }
 .foot p { max-width: 72ch; }
 
 /* strona główna */
-.hero { padding-block: clamp(1.5rem, 4vw, 3.5rem) var(--s5); }
-.hero h1 { font-size: clamp(2.5rem, 15vw, 12.6rem); font-stretch: 125%; font-weight: 760; line-height: .95; letter-spacing: -.045em; margin-left: -.045em; white-space: nowrap; }
+.hero { padding-block: var(--s2) var(--s5); }
+/* tabliczka z nazwą: ta sama co w ikonie strony, krzywe zamiast fontu */
+.hero h1 svg { display: block; width: 100%; height: auto; }
 .hero-text { display: grid; gap: var(--s2) var(--s4); margin-top: var(--s4); }
 .lead { font-size: clamp(1.2rem, 1.05rem + .7vw, 1.5rem); line-height: 1.42; max-width: 40ch; }
 .hero-text .note { align-self: end; }
@@ -71,7 +72,8 @@ p + p, h2 + p { margin-top: var(--s2); }
 .entry h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .entry p { margin-top: var(--s2); }
 .mat { display: grid; place-items: center; padding: clamp(.75rem, 3vw, 2.25rem); background: var(--mat); border-radius: 6px; }
-.mat img { border-radius: 3px; }
+/* ramka: ciemna listwa jak tabliczka z logo, w środku cienki jasny rant */
+.frame { padding: 2px; border: clamp(6px, 1vw, 12px) solid var(--ink); border-radius: clamp(8px, 1.2vw, 14px); background: var(--mat); box-shadow: 0 0 0 1px color-mix(in srgb, var(--tone) 45%, transparent), 0 16px 28px -16px color-mix(in srgb, var(--tone) 70%, transparent); }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: var(--s3); font-size: .875rem; line-height: 1.4; }
 .tags li { padding: .2rem .6rem; border: 1px solid var(--line); border-radius: 3px; }
 .tags li:first-child { border-color: var(--mat); background: var(--mat); color: var(--tone); font-weight: 600; }
@@ -94,23 +96,24 @@ dt { font-weight: 700; }
 .cols { display: grid; gap: var(--s4); }
 
 .shot { min-width: 0; }
-.shot a { display: block; }
 .shot figcaption { margin-top: .75rem; font-size: .9375rem; line-height: 1.45; color: var(--soft); max-width: 72ch; }
 .shot figcaption b { color: var(--ink); }
 .missing { width: 100%; padding: var(--s5) var(--s3); border: 1px dashed var(--tone); border-radius: 3px; text-align: center; max-width: none; }
 .source { margin-top: var(--s2); font-size: .9375rem; color: var(--soft); }
 
-.pick a { display: block; padding: .6rem .75rem; border-left: 3px solid var(--line); text-decoration: none; line-height: 1.4; }
+.pick button {
+  width: 100%; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; display: block; padding: .6rem .75rem; border-left: 3px solid var(--line); line-height: 1.4;
+}
 .pick b { display: block; font-weight: 600; }
 .pick span { color: var(--soft); font-size: .9375rem; }
-.pick a:hover { border-color: var(--tone); }
-.pick a[aria-current] { border-color: var(--tone); background: var(--mat); }
-.pick a[aria-current] b { color: var(--tone); }
-.pick a[aria-current] span { color: var(--ink); }
+.pick button:hover { border-color: var(--tone); }
+.pick button[aria-current] { border-color: var(--tone); background: var(--mat); }
+.pick button[aria-current] b { color: var(--tone); }
+.pick button[aria-current] span { color: var(--ink); }
 .pick h3 { font-size: 1rem; margin-bottom: var(--s1); }
 .eras { display: grid; gap: var(--s3) var(--s2); grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); margin-top: var(--s3); }
 .row { display: grid; gap: var(--s1); grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); margin-top: var(--s3); }
-.row a { height: 100%; border-left: 0; border-top: 3px solid var(--line); }
+.row button { height: 100%; border-left: 0; border-top: 3px solid var(--line); }
 
 .facts.cols { row-gap: 0; }
 .facts > div { padding-block: var(--s2); border-top: 1px solid var(--line); }
@@ -144,10 +147,16 @@ thead th { border-top: 0; color: var(--soft); font-weight: 500; font-size: .9375
   .entry.five { grid-column: span 5; }
   .entry:not(.wide) .mat { height: 25rem; }
   .entry:not(.wide) .mat a { display: grid; place-items: center; }
-  .entry:not(.wide) .mat img { max-height: 20.5rem; width: auto; }
+  .entry:not(.wide) .mat img { max-height: 21.5rem; width: auto; }
   .head { grid-template-columns: 7fr 5fr; align-items: end; }
   .side { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); gap: var(--s3); align-items: start; }
   .scale { grid-template-columns: repeat(12, 1fr); }
   .two { grid-template-columns: 1fr 1fr; }
   .split { grid-template-columns: 5fr 7fr; align-items: start; }
+}
+@media (max-width: 30rem) {
+  .top { font-size: 1rem; column-gap: var(--s2); }
+  .top ul { gap: var(--s2); }
+  .brand { gap: .45rem; font-stretch: 110%; }
+  .brand img { width: 30px; height: 30px; }
 }

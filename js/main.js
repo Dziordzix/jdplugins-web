@@ -1,5 +1,5 @@
 /* Podmiana zrzutów na podstronach wtyczek i komunikat, gdy obrazek się nie wczyta.
-   Bez JavaScriptu strona działa dalej: pozycje listy są zwykłymi linkami do zdjęć. */
+   Nazwa zrzutu jest w data-shot; pliki: <nazwa>-800.webp, <nazwa>-1200.webp, <nazwa>.webp. */
 (function () {
   'use strict';
 
@@ -20,32 +20,29 @@
   document.querySelectorAll('[data-gallery]').forEach(function (gallery) {
     const shot = gallery.querySelector('.shot');
     const img = shot.querySelector('img');
-    const full = shot.querySelector('a');
     const caption = shot.querySelector('figcaption');
-    const links = Array.from(gallery.querySelectorAll('.pick a'));
+    const buttons = Array.from(gallery.querySelectorAll('[data-shot]'));
 
     gallery.addEventListener('click', function (e) {
-      const link = e.target.closest('.pick a');
-      if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-      e.preventDefault();
+      const button = e.target.closest('[data-shot]');
+      if (!button) return;
 
-      const src = link.getAttribute('href');
-      const title = link.querySelector('b').textContent;
-      const extra = link.querySelector('span');
-      const note = link.dataset.note || (extra ? extra.textContent : '');
+      const base = 'assets/shots/' + button.dataset.shot;
+      const title = button.querySelector('b').textContent;
+      const extra = button.querySelector('span');
+      const note = button.dataset.note || (extra ? extra.textContent : '');
       const old = shot.querySelector('.missing');
       if (old) old.remove();
 
       img.hidden = false;
       img.alt = 'Okno wtyczki: ' + title;
-      img.srcset = src.replace('.webp', '-sm.webp') + ' 800w, ' + src + ' ' + img.getAttribute('width') + 'w';
-      img.src = src;
-      full.href = src;
+      img.srcset = base + '-800.webp 800w, ' + base + '-1200.webp 1200w, ' + base + '.webp ' + img.getAttribute('width') + 'w';
+      img.src = base + '-1200.webp';
       const b = document.createElement('b');
       b.textContent = title + '. ';
       caption.replaceChildren(b, note);
-      links.forEach(function (l) {
-        if (l === link) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
+      buttons.forEach(function (l) {
+        if (l === button) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
       });
     });
   });
