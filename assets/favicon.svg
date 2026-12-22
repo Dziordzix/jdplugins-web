@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#c3c9d2"/><stop offset=".55" stop-color="#f4f5f8"/><stop offset=".8" stop-color="#9aa2ae"/><stop offset="1" stop-color="#e6e9ee"/>
-    </linearGradient>
-    <linearGradient id="p" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#9fd8ff"/><stop offset=".5" stop-color="#9a8cff"/><stop offset="1" stop-color="#e59ad8"/>
-    </linearGradient>
-    <linearGradient id="t" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3b4252"/><stop offset="1" stop-color="#141924"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#c)"/>
-  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.3" fill="none" stroke="url(#p)" stroke-width="1.5"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="27" letter-spacing="-1.5" fill="url(#t)">JD</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#1c1b20"/><path fill="#fff" d="M19.6 43.8Q16.6 43.8 14.4 43Q12.3 42.1 11.1 40.3Q10 38.6 10 35.8V35.1H16.1V35.8Q16.1 37.5 16.9 38.2Q17.8 39 19.4 39Q21.1 39 22 38Q22.9 37.1 22.9 35.1V20.5H29.3V35Q29.3 38 28.1 40Q27 42 24.8 42.9Q22.6 43.8 19.6 43.8ZM30.3 43.4V20.5H41.4Q45.4 20.5 48.2 21.8Q51 23.1 52.5 25.6Q54 28.2 54 32Q54 35.8 52.5 38.3Q51 40.9 48.2 42.2Q45.4 43.4 41.4 43.4ZM36.7 38.6H41.2Q42.7 38.6 43.8 38.2Q45 37.8 45.8 37Q46.6 36.2 47 35.1Q47.5 34 47.5 32.5V31.4Q47.5 30 47 28.8Q46.6 27.7 45.8 26.9Q45 26.2 43.8 25.8Q42.7 25.4 41.2 25.4H36.7Z"/></svg>

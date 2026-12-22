@@ -3,108 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JD Plugins · Autorskie Wtyczki VST3</title>
-  <meta name="description" content="JD Plugins – autorskie wtyczki VST3 do gitary i basu. Prawdziwe okna wtyczek, inspiracje i krótkie opisy.">
-  <meta name="theme-color" content="#f4f5f7">
+  <title>JD Plugins: wtyczki VST3 do ciężkich gitar</title>
+  <meta name="description" content="Pięć autorskich wtyczek VST3 na Windows: rigi do gothic doomu, death metalu i black metalu oraz pitch shifter do gitary i basu.">
+  <link rel="canonical" href="https://dziordzix.github.io/jdplugins-web/">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="JD Plugins · Autorskie Wtyczki VST3">
-  <meta property="og:description" content="5 autorskich wtyczek VST3 do gitary i basu.">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="JD Plugins">
+  <meta property="og:title" content="JD Plugins: wtyczki VST3 do ciężkich gitar">
+  <meta property="og:description" content="Pięć autorskich wtyczek VST3 na Windows: rigi do gothic doomu, death metalu i black metalu oraz pitch shifter do gitary i basu.">
   <meta property="og:url" content="https://dziordzix.github.io/jdplugins-web/">
   <meta property="og:image" content="https://dziordzix.github.io/jdplugins-web/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JD Plugins i okno wtyczki TON Studio Suite">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="#top"><img src="assets/favicon.svg" alt="" width="30" height="30"> JD Plugins</a>
-    <nav>
-      <a href="#wtyczki">Wtyczki</a>
-      <a href="#slowniczek">Słowniczek</a>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top wrap">
+    <a class="brand" href="index.html">JD Plugins</a>
+    <nav aria-label="Główna">
+      <ul>
+        <li><a href="index.html#wtyczki">Wtyczki</a></li>
+        <li><a href="index.html#slowniczek">Słowniczek</a></li>
+      </ul>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <p class="eyebrow">Autorskie wtyczki VST3</p>
-      <h1 class="wordmark" aria-label="JD Plugins">
-        <span class="wm-badge" aria-hidden="true">JD</span>
-        <span class="wm-word" aria-hidden="true">Plugins</span>
-      </h1>
-      <p class="lead">Wirtualny sprzęt do gitary i basu. Windows, testowane w FL Studio.</p>
-      <ul class="hero-stats">
-        <li><b id="stat-plugins">5</b> <span id="stat-plugins-l">Wtyczek</span></li>
-        <li><b id="stat-shots">0</b> <span id="stat-shots-l">Zdjęć GUI</span></li>
-        <li><b>VST3</b> <span>Windows</span></li>
-      </ul>
+  <main id="tresc">
+    <section class="hero wrap">
+      <h1>JD Plugins</h1>
+      <div class="hero-text">
+        <p class="lead">Wtyczki VST3 do ciężkich gitar: cztery kompletne rigi, każdy pod inną odmianę metalu, i pitch shifter, który przyda się też basistom.</p>
+        <p class="note">Działają w Windows, robione z myślą o FL Studio. Strona jest portfolio, więc plików do pobrania tu nie ma.</p>
+      </div>
     </section>
 
-    <section class="section" id="wtyczki">
-      <div class="section-head">
-        <h2>Wtyczki</h2>
-        <div class="filters" id="filters" role="group" aria-label="Filtruj wtyczki"></div>
+    <section class="wrap" id="wtyczki" aria-labelledby="h-wtyczki">
+      <h2 id="h-wtyczki" class="sr">Wtyczki</h2>
+      <div class="list">
+
+        <article class="entry wide ton" id="ton">
+          <div class="mat"><a href="ton.html" tabindex="-1" aria-hidden="true"><img src="assets/shots/ton-c.webp" srcset="assets/shots/ton-c-sm.webp 800w, assets/shots/ton-c.webp 1240w" sizes="(min-width: 56rem) 40rem, 90vw" width="1240" height="800" alt=""></a></div>
+          <div>
+            <h3><a href="ton.html">TON Studio Suite</a></h3>
+            <p>Wolne riffy, chorus i pogłos, który wisi jeszcze chwilę po akordzie. Punktem wyjścia był Type O Negative: gruby dół, ciepła góra i dużo przestrzeni wokół gitary.</p>
+            <p>Siedem banków prowadzi od suchego Slow &amp; Heavy do zwartego Emerald Grave. Każdy ma osobne ustawienie do riffów i do solówek, a całe okno zmienia kolor razem z bankiem.</p>
+            <ul class="tags" aria-label="Cechy"><li>Gothic doom</li><li>Stroje do B standard</li><li>Chorus, flanger, phaser</li></ul>
+          </div>
+        </article>
+
+        <article class="entry death" id="death">
+          <div class="mat"><a href="death.html" tabindex="-1" aria-hidden="true"><img src="assets/shots/death-3.webp" srcset="assets/shots/death-3-sm.webp 800w, assets/shots/death-3.webp 1180w" sizes="(min-width: 56rem) 36rem, 90vw" width="1180" height="760" loading="lazy" alt=""></a></div>
+          <div>
+            <h3><a href="death.html">Death Studio Suite</a></h3>
+            <p>Historia brzmienia zespołu Death w siedmiu presetach, od tranzystorowego brudu debiutu po gorący, śpiewny ton z końca. Solówki i tapping wspiera Shred Boost: wyrównuje ciche dźwięki, zanim trafią do wzmacniacza.</p>
+            <ul class="tags" aria-label="Cechy"><li>Death metal</li><li>Legato i tapping</li><li>Własne IR</li></ul>
+          </div>
+        </article>
+
+        <article class="entry corpse" id="corpse">
+          <div class="mat"><a href="corpse.html" tabindex="-1" aria-hidden="true"><img src="assets/shots/corpse-10.webp" srcset="assets/shots/corpse-10-sm.webp 800w, assets/shots/corpse-10.webp 1600w" sizes="(min-width: 56rem) 36rem, 90vw" width="1600" height="900" loading="lazy" alt=""></a></div>
+          <div>
+            <h3><a href="corpse.html">Corpse Studio Suite</a></h3>
+            <p>Wybierasz strój, od E standard aż po F jedenaście półtonów niżej, a bramka, dół i boost ustawiają się pod najniższą strunę. Pod spodem grają równolegle dwie głowy, każda z innym przesterem. Wzorem był Cannibal Corpse.</p>
+            <ul class="tags" aria-label="Cechy"><li>Brutal death metal</li><li>12 strojów</li><li>9 głów do łączenia w pary</li><li>16 presetów</li></ul>
+          </div>
+        </article>
+
+        <article class="entry seven dsbm" id="dsbm">
+          <div class="mat"><a href="dsbm.html" tabindex="-1" aria-hidden="true"><img src="assets/shots/dsbm-main.webp" srcset="assets/shots/dsbm-main-sm.webp 800w, assets/shots/dsbm-main.webp 1000w" sizes="(min-width: 56rem) 36rem, 90vw" width="1000" height="600" loading="lazy" alt=""></a></div>
+          <div>
+            <h3><a href="dsbm.html">DSBM Guitar Rig</a></h3>
+            <p>Zimna ściana na kanale Bleak Rot albo szklisty clean na Pale Hollow. Resztę nastroju robi pogłos, który da się rozciągnąć do prawie dziesięciu sekund.</p>
+            <p>Dobre miejsce, żeby zacząć: preset Winter Frost i jeden długo trzymany akord.</p>
+            <ul class="tags" aria-label="Cechy"><li>Depressive black metal</li><li>Stroik</li><li>Pogłos do 9,6 s</li></ul>
+          </div>
+        </article>
+
+        <article class="entry five grave" id="graveshift">
+          <div class="mat"><a href="graveshift.html" tabindex="-1" aria-hidden="true"><img src="assets/shots/graveshift.webp" width="440" height="340" loading="lazy" decoding="async" alt=""></a></div>
+          <div>
+            <h3><a href="graveshift.html">GraveShift</a></h3>
+            <p>Kawałek jest w B, a gitara stoi w E? Dwie gałki załatwiają sprawę: Pitch przestraja do oktawy w dół lub w górę, Mix dokłada oryginalny sygnał.</p>
+            <ul class="tags" aria-label="Cechy"><li>Pitch shifter</li><li>Gitara i bas</li><li>±12 półtonów</li></ul>
+          </div>
+        </article>
       </div>
-      <div class="grid" id="grid"></div>
     </section>
 
-    <section class="section" id="slowniczek">
-      <div class="section-head">
-        <h2>Słowniczek</h2>
-        <p class="sub">Najedź na słowo.</p>
-      </div>
-      <div class="glossary">
-        <span class="gl" tabindex="0" data-tip="Wirtualny sprzęt w programie do muzyki">VST3</span>
-        <span class="gl" tabindex="0" data-tip="Ile przesteru – od czystego do ściany">Gain</span>
-        <span class="gl" tabindex="0" data-tip="Gotowe ustawienie wszystkich gałek">Preset</span>
-        <span class="gl" tabindex="0" data-tip="Ustawienie do grania riffów">Rhythm</span>
-        <span class="gl" tabindex="0" data-tip="Ustawienie do solówek">Lead</span>
-        <span class="gl" tabindex="0" data-tip="Wirtualna kolumna głośnikowa">Cab / IR</span>
-        <span class="gl" tabindex="0" data-tip="Wycisza szum, gdy nie grasz">Noise Gate</span>
-        <span class="gl" tabindex="0" data-tip="Pogłos – brzmienie dużej sali">Reverb</span>
-        <span class="gl" tabindex="0" data-tip="Echo – powtórzenia dźwięku">Delay</span>
-        <span class="gl" tabindex="0" data-tip="Jeden próg na gryfie">Półton</span>
-      </div>
+    <section class="words wrap" id="slowniczek" aria-labelledby="h-slow">
+      <h2 id="h-slow">Słowniczek</h2>
+      <p>Kilka pojęć, które wracają w opisach.</p>
+      <dl>
+        <div><dt>VST3</dt><dd>Format wtyczek, które otwierasz wewnątrz programu do muzyki, na przykład FL Studio.</dd></div>
+        <div><dt>Rig</dt><dd>Cały zestaw gitarzysty: efekty, wzmacniacz i kolumna.</dd></div>
+        <div><dt>DI</dt><dd>Czysty sygnał gitary nagrany wprost z interfejsu, jeszcze bez wzmacniacza.</dd></div>
+        <div><dt>Gain</dt><dd>Ilość przesteru. Im więcej, tym gęstszy i bardziej ściśnięty dźwięk.</dd></div>
+        <div><dt>Głowa</dt><dd>Sam wzmacniacz, bez głośników.</dd></div>
+        <div><dt>Kolumna i IR</dt><dd>Głośniki z mikrofonem. IR to plik, w którym zapisano brzmienie konkretnej kolumny.</dd></div>
+        <div><dt>Bramka szumów</dt><dd>Ucisza gitarę, kiedy nie grasz. Przy dużym gainie trudno się bez niej obejść.</dd></div>
+        <div><dt>Palm mute</dt><dd>Granie ze strunami przytłumionymi bokiem dłoni przy mostku.</dd></div>
+        <div><dt>Rhythm i Lead</dt><dd>Dwa ustawienia tego samego brzmienia: do riffów i do solówek.</dd></div>
+        <div><dt>Półton</dt><dd>Odległość jednego progu na gryfie. Dwanaście półtonów to oktawa.</dd></div>
+      </dl>
     </section>
   </main>
 
-  <footer class="footer">
-    <p class="foot-brand">JD Plugins</p>
-    <p>VST3 · Windows · Testowane w FL Studio</p>
-    <p class="fine">Zdjęcia to prawdziwe okna wtyczek: zapisane przez ich programy testowe lub zrzucone z działającego programu (GraveShift). Nazwy zespołów opisują tylko inspirację. Projekt prywatny, niezwiązany z wykonawcami ani producentami sprzętu. © <span id="year">2026</span> JD</p>
-  </footer>
-
-  <dialog class="view" id="view" aria-labelledby="v-title">
-    <div class="view-inner">
-      <header class="view-head">
-        <div>
-          <span class="chip" id="v-genre"></span>
-          <h2 id="v-title"></h2>
-        </div>
-        <div class="view-actions">
-          <button type="button" class="btn" id="v-copy">Kopiuj link</button>
-          <button type="button" class="btn icon" id="v-prev" aria-label="Poprzednia wtyczka">‹</button>
-          <button type="button" class="btn icon" id="v-next" aria-label="Następna wtyczka">›</button>
-          <button type="button" class="btn icon dark" id="v-close" aria-label="Zamknij" autofocus>×</button>
-        </div>
-      </header>
-      <div class="view-media" id="v-media"></div>
-      <div class="thumbs" id="v-thumbs"></div>
-      <div class="view-info">
-        <div class="info"><span class="label">Inspiracja</span><p id="v-insp"></p></div>
-        <div class="info"><span class="label">Dla kogo</span><p id="v-who"></p></div>
-        <div class="info"><span class="label">Na czym polega</span><ul class="points" id="v-points"></ul></div>
-      </div>
-      <div class="stats" id="v-stats"></div>
+  <footer class="foot">
+    <div class="wrap">
+      <p>Zdjęcia pokazują prawdziwe okna wtyczek, zapisane poza FL Studio. Nazwy zespołów mówią tylko, skąd wzięła się inspiracja. To prywatny projekt, niezwiązany z wykonawcami ani z producentami sprzętu.</p>
+      <p>© 2026 JD Plugins</p>
     </div>
-  </dialog>
-
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+  </footer>
 </body>
 </html>

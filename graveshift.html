@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GraveShift, pitch shifter do gitary i basu | JD Plugins</title>
+  <meta name="description" content="Pitch shifter VST3 do gitary i basu: do 12 półtonów w dół lub w górę bez zmiany tempa, dwie gałki, ok. 24 ms opóźnienia.">
+  <link rel="canonical" href="https://dziordzix.github.io/jdplugins-web/graveshift.html">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="JD Plugins">
+  <meta property="og:title" content="GraveShift, pitch shifter do gitary i basu | JD Plugins">
+  <meta property="og:description" content="Pitch shifter VST3 do gitary i basu: do 12 półtonów w dół lub w górę bez zmiany tempa, dwie gałki, ok. 24 ms opóźnienia.">
+  <meta property="og:url" content="https://dziordzix.github.io/jdplugins-web/graveshift.html">
+  <meta property="og:image" content="https://dziordzix.github.io/jdplugins-web/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JD Plugins i okno wtyczki TON Studio Suite">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="grave">
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top wrap">
+    <a class="brand" href="index.html">JD Plugins</a>
+    <nav aria-label="Główna">
+      <ul>
+        <li><a href="index.html#wtyczki">Wtyczki</a></li>
+        <li><a href="index.html#slowniczek">Słowniczek</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="tresc" class="wrap">
+    <div class="head">
+      <h1>GraveShift</h1>
+      <div>
+        <p class="lead">Przestraja gitarę albo bas bez dotykania kluczy i bez zmiany tempa. Zrobiony pod niskie stroje doomu i death metalu.</p>
+        <ul class="tags" aria-label="Cechy"><li>Pitch shifter</li><li>Gitara i bas</li><li>2 gałki</li></ul>
+      </div>
+    </div>
+    <section class="cols two" style="align-items:center">
+      <figure class="shot">
+        <div class="mat"><img src="assets/shots/graveshift.webp" width="440" height="340" decoding="async" alt="Okno GraveShift: wyświetlacz z napisem 0 st, E standard, oraz gałki Pitch i Mix"></div>
+        <figcaption>Okno wersji Standalone w oryginalnym rozmiarze. Zrzut z FL Studio nie był dołączony.</figcaption>
+      </figure>
+      <div>
+        <h2>Pitch i Mix, nic więcej</h2>
+        <p>Pitch przeskakuje co półton, a wyświetlacz od razu pokazuje, w jakim stroju wylądujesz. Mix na 100% daje samą przestrojoną gitarę. W połowie skali słychać obie naraz i masz oktawer.</p>
+        <p>Wstaw go jako pierwszy, przed wzmacniaczem. Przestrajanie czystego sygnału brzmi dużo lepiej niż przestrajanie przesteru.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Ustawienia na start</h2>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Chcesz</th><th scope="col">Pitch</th><th scope="col">Mix</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Z E standard zejść do D</th><td>−2</td><td>100%</td></tr>
+          <tr><th scope="row">Z E standard zejść do B</th><td>−5</td><td>100%</td></tr>
+          <tr><th scope="row">Pogrubić riff oktawą niżej</th><td>−12</td><td>50%</td></tr>
+          <tr><th scope="row">Dołożyć kwintę nad pojedynczym dźwiękiem</th><td>+7</td><td>50%</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="block cols two">
+      <div class="aside">
+        <h2>Co z atakiem i opóźnieniem</h2>
+        <p>GraveShift czyta sygnał jednym głosem i skleja go między uderzeniami kostki, dlatego przestrojony riff nie traci konturu. Kosztuje to około 24 ms. Przy odtwarzaniu FL Studio to wyrówna, ale grając na żywo, poczujesz te milisekundy razem z opóźnieniem interfejsu.</p>
+      </div>
+      <div class="aside">
+        <h2>Gdzie ma granice</h2>
+        <p>Najlepiej radzi sobie z pojedynczymi dźwiękami i kwintami. W gęstych akordach może pojawić się lekkie migotanie, a przy pełnej oktawie w górę atak kostki jest mniej czysty.</p>
+      </div>
+    </section>
+    <nav class="next" aria-label="Pozostałe wtyczki">
+      <a href="index.html#wtyczki">Wszystkie wtyczki</a>
+      <a href="ton.html">Następna: TON Studio Suite</a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Zdjęcia pokazują prawdziwe okna wtyczek, zapisane poza FL Studio. Nazwy zespołów mówią tylko, skąd wzięła się inspiracja. To prywatny projekt, niezwiązany z wykonawcami ani z producentami sprzętu.</p>
+      <p>© 2026 JD Plugins</p>
+    </div>
+  </footer>
+</body>
+</html>
