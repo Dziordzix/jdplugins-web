@@ -171,3 +171,14 @@ thead th { border-top: 0; color: var(--soft); font-weight: 500; font-size: .9375
 }
 #jak-pobrac .cols { gap: var(--s2) var(--s4); }
 #jak-pobrac p { margin-top: 0; }
+
+/* małe pytania na dole strony głównej, odpowiedź otwiera się po kliknięciu */
+.faq { font-size: .9375rem; }
+.faq h2 { font-size: 1.125rem; }
+.faq details { max-width: 40rem; border-bottom: 1px solid var(--line); }
+.faq summary { display: flex; justify-content: space-between; align-items: center; gap: var(--s2); padding: .6rem .25rem .6rem 0; font-weight: 600; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ''; flex: none; width: .5rem; height: .5rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); }
+.faq details[open] summary::after { transform: translateY(25%) rotate(225deg); }
+.faq details p { padding: 0 1.75rem .9rem 0; color: var(--soft); }
+.block.faq > h2 + * { margin-top: var(--s1); }
