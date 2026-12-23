@@ -29,7 +29,7 @@ CNAME             własna domena (jdplugins.pl), nie usuwać
 
 Font zawiera litery polskie i podstawową łacinę. Inne znaki (np. `é`) pokażą się fontem systemowym.
 
-Po zmianie `css/style.css` lub `js/main.js` podbij `?v=11` w plikach HTML, żeby przeglądarki pobrały nową wersję.
+Po zmianie `css/style.css` lub `js/main.js` podbij `?v=12` w plikach HTML, żeby przeglądarki pobrały nową wersję.
 Po podmianie zrzutów podbij też `v` na początku `js/main.js`.
 
 ## Zrzuty

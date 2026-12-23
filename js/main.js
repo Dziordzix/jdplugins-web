@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  const v = '?v=11'; // podbij po podmianie zrzutów, inaczej przeglądarki pokażą stare
+  const v = '?v=12'; // podbij po podmianie zrzutów, inaczej przeglądarki pokażą stare
 
   function watch(img) {
     function fail() {
