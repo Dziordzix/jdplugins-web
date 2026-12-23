@@ -2,7 +2,7 @@
 
 Portfolio autorskich wtyczek VST3 do gitary i basu: **https://jdplugins.pl/**
 
-Czysty HTML, CSS i odrobina JavaScriptu. Bez budowania i bez zewnętrznych zależności.
+Czysty HTML, CSS i odrobina JavaScriptu. Bez budowania; jedyna zewnętrzna część to licznik odwiedzin (PostHog).
 
 | Podstrona | Wtyczka | Folder źródłowy |
 |---|---|---|
@@ -20,6 +20,8 @@ index.html        strona główna: do czego służą wtyczki i karty wtyczek
 404.html          strona błędu (ma <base href="/">, bo strona stoi w katalogu głównym domeny)
 css/style.css     wygląd; kolory wtyczek są na górze pliku (.ton, .death, ...)
 js/main.js        podmiana zrzutów i komunikat, gdy obraz się nie wczyta
+js/licznik.js     licznik odwiedzin: wejścia, kliknięcia „Sprawdź”, moment wyjścia; bez ciasteczek
+js/posthog.js     biblioteka PostHoga, z której korzysta licznik; nie edytować
 assets/shots/     zrzuty: <nazwa>.webp (pełny), <nazwa>-1200.webp i <nazwa>-800.webp
 assets/fonts/     Archivo (licencja OFL), okrojone do znaków używanych na stronie
 tools/check.py    test linków, plików i obrazków
@@ -31,6 +33,12 @@ Font zawiera litery polskie i podstawową łacinę. Inne znaki (np. `é`) pokaż
 
 Po zmianie `css/style.css` lub `js/main.js` podbij `?v=12` w plikach HTML, żeby przeglądarki pobrały nową wersję.
 Po podmianie zrzutów podbij też `v` na początku `js/main.js`.
+
+## Licznik odwiedzin
+
+Statystyki pokazuje aplikacja JD Stats. Żeby nie liczyć własnych wejść, otwórz raz w każdej swojej przeglądarce
+https://jdplugins.pl/?nie-licz=1 (cofnięcie: `?nie-licz=0`). Po zmianie `js/licznik.js` podbij jego `?v=1` w plikach HTML.
+Licznik działa tylko pod adresem jdplugins.pl, więc podgląd na komputerze niczego nie wysyła.
 
 ## Zrzuty
 
