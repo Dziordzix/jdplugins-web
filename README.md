@@ -29,7 +29,8 @@ CNAME             własna domena (jdplugins.pl), nie usuwać
 
 Font zawiera litery polskie i podstawową łacinę. Inne znaki (np. `é`) pokażą się fontem systemowym.
 
-Po zmianie `css/style.css` lub `js/main.js` podbij `?v=10` w plikach HTML, żeby przeglądarki pobrały nową wersję.
+Po zmianie `css/style.css` lub `js/main.js` podbij `?v=11` w plikach HTML, żeby przeglądarki pobrały nową wersję.
+Po podmianie zrzutów podbij też `v` na początku `js/main.js`.
 
 ## Zrzuty
 
@@ -37,7 +38,7 @@ W folderach wtyczek nie ma zrzutów z FL Studio. Obrazy to prawdziwe okna wtycze
 programy testowe:
 
 ```powershell
-TONPublicOfflineTest.exe <folder> --ui
+TONPublicOfflineTest.exe <folder> --ui 2
 DSSTests.exe --only none --snapshots <folder>
 CorpseStudioTests.exe ui <folder> 2
 DSBMTests.exe --dump-gui <folder>\dsbm

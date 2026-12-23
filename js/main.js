@@ -3,6 +3,8 @@
 (function () {
   'use strict';
 
+  const v = '?v=11'; // podbij po podmianie zrzutów, inaczej przeglądarki pokażą stare
+
   function watch(img) {
     function fail() {
       if (img.hidden) return;
@@ -36,8 +38,8 @@
 
       img.hidden = false;
       img.alt = 'Okno wtyczki: ' + title;
-      img.srcset = base + '-800.webp 800w, ' + base + '-1200.webp 1200w, ' + base + '.webp ' + img.getAttribute('width') + 'w';
-      img.src = base + '-1200.webp';
+      img.srcset = base + '-800.webp' + v + ' 800w, ' + base + '-1200.webp' + v + ' 1200w, ' + base + '.webp' + v + ' ' + img.getAttribute('width') + 'w';
+      img.src = base + '-1200.webp' + v;
       const b = document.createElement('b');
       b.textContent = title + '. ';
       caption.replaceChildren(b, note);
