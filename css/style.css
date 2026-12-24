@@ -181,4 +181,5 @@ thead th { border-top: 0; color: var(--soft); font-weight: 500; font-size: .9375
 .faq summary::after { content: ''; flex: none; width: .5rem; height: .5rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); }
 .faq details[open] summary::after { transform: translateY(25%) rotate(225deg); }
 .faq details p { padding: 0 1.75rem .9rem 0; color: var(--soft); }
+.faq details ol { padding: 0 1.75rem .9rem 1.25rem; color: var(--soft); list-style: decimal; }
 .block.faq > h2 + * { margin-top: var(--s1); }
