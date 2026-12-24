@@ -24,6 +24,8 @@ js/licznik.js     licznik odwiedzin: wejścia, kliknięcia „Sprawdź”, momen
 js/posthog.js     biblioteka PostHoga, z której korzysta licznik; nie edytować
 assets/shots/     zrzuty: <nazwa>.webp (pełny), <nazwa>-1200.webp i <nazwa>-800.webp
 assets/fonts/     Archivo (licencja OFL), okrojone do znaków używanych na stronie
+sitemap.xml       lista stron dla Google; nową podstronę dopisz też tutaj
+robots.txt        pozwala wyszukiwarkom czytać stronę i wskazuje sitemap.xml
 tools/check.py    test linków, plików i obrazków
 .nojekyll         GitHub Pages podaje pliki 1:1
 CNAME             własna domena (jdplugins.pl), nie usuwać
